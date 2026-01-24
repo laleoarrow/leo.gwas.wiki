@@ -4,6 +4,9 @@ The leo.gwas denpends on quite a lot package, some of which can be difficult to 
 
 ```{R}
 options(timeout = 1000000)
+pak::pkg_install("github::laleoarrow/leo.gwas")
+
+# if not lucky
 remotes::install_github("MRCIEU/TwoSampleMR")
 devtools::install_github("explodecomputer/plinkbinr")
 BiocManager::install("minfi")
