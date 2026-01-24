@@ -4,6 +4,7 @@ The leo.gwas denpends on quite a lot package, some of which can be difficult to 
 
 ```{R}
 options(timeout = 1000000)
+devtools::install_github("laleoarrow/leo.gwas")
 pak::pkg_install("github::laleoarrow/leo.gwas")
 
 # if not lucky
