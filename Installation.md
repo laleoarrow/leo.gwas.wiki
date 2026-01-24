@@ -7,4 +7,6 @@ options(timeout = 1000000)
 remotes::install_github("MRCIEU/TwoSampleMR")
 devtools::install_github("explodecomputer/plinkbinr")
 BiocManager::install("minfi")
+remotes::install_github("catboost/catboost", subdir = "catboost/R-package")
+
 ```
