@@ -10,6 +10,7 @@ pak::pkg_install("github::laleoarrow/leo.gwas")
 remotes::install_github("MRCIEU/TwoSampleMR")
 devtools::install_github("explodecomputer/plinkbinr")
 BiocManager::install("minfi")
-remotes::install_github("catboost/catboost", subdir = "catboost/R-package")
 
+# https://catboost.ai/docs/en/installation/r-installation-binary-installation
+remotes::install_github("catboost/catboost", subdir = "catboost/R-package")
 ```
