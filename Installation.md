@@ -14,4 +14,6 @@ BiocManager::install("minfi")
 
 # https://catboost.ai/docs/en/installation/r-installation-binary-installation
 remotes::install_github("catboost/catboost", subdir = "catboost/R-package")
+
+devtools::install_github('VPetukhov/ggrastr', build_vignettes = F)
 ```
