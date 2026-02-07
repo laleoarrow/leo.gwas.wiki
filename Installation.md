@@ -1,5 +1,7 @@
 Welcome to the leo.gwas wiki!
 
+For the most up-to-date installation guide, please refer to the official tutorial: https://laleoarrow.github.io/leo.gwas/articles/installation.html
+
 The leo.gwas denpends on quite a lot package, some of which can be difficult to install. If you encounter difficulties in installation, it is recommended to build all depend packages first. Some example are shown below.
 
 ```{R}
